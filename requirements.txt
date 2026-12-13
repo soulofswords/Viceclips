@@ -3,3 +3,10 @@ google-genai>=0.8.0
 requests>=2.32.0
 python-dotenv>=1.0.1
 Pillow>=10.0.0
+yt-dlp>=2024.10.7
+# PeakCut's studio.render imports soundfile at import time (render_clipper.py / render_hindi_clipper.py)
+soundfile>=0.14.0
+numpy
+filelock>=3.12
+google-auth-oauthlib>=1.2,<2
+pywin32>=306; sys_platform=="win32"
